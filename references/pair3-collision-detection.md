@@ -64,6 +64,8 @@ For Pair 3, the wire-end assembly was shifted **+0.5** in X (from V21) to get V2
 3. **Block INSERT extents need block definition lookup.** The script uses approximate block scaling. For exact geometry, resolve the block definition and compute its bounding box from constituent entities.
 4. **Margin must be context-appropriate.** 0.02 works for text-text overlap. For text-line or text-hatch overlap, a larger margin (0.05) may be needed to account for visual weight.
 5. **Do not skip re-check after export.** The collision detector runs on DXF. After DWG export, layer scaling or font substitution might alter text extents. A final visual inspection of the DWG preview is still required.
+6. **Shift entire assembly, not individual entities.** When relocating a callout group attached to a wire, extend the wire AND shift all dependent symbols (WFEND, WECOIL, bracket, leader, tag, notes) by the same Δx. Shifting one entity and not others causes the tag to float off the wire. See `references/pair3-v19-v24-iteration-log.md`.
+7. **Margin ≥ 0.05 for text-to-text.** The V21→V22 micro-overlap (0.004 units) was below visual tolerance but still annoyed the user. Use a minimum margin of 0.05 DXF units (≈ 1.3 mm) for all text-to-text checks.
 
 ## Reusable Script
 

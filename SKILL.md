@@ -2,7 +2,7 @@
 name: vlm-cad-automation
 description: Build and operate a VLM-assisted CAD/DWG editing pipeline — PDF annotation ingestion, 4-tier execution (ezdxf/QCAD/ODA/VLM+X11), multi-layer confidence scoring, and tamper-evident audit infrastructure.
 tags: [vlm, cad, dwg, dxf, qcad, ollama, vision-model, automation, pdf-annotation, confidence-scoring, audit]
-version: 1.1.0
+version: 1.2.0
 author: Hermes Agent
 metadata:
   hermes:
@@ -20,7 +20,7 @@ Automate DWG/DXF editing from PDF markup annotations using a tiered hybrid pipel
 
 **Related:** Pair 1 V11 ground-reference lesson → `references/pair1-v11-ground-reference.md`.
 
-**Related:** Pair 3 terminal-cloning lessons → `references/pair3-v10-explicit-cloning.md`, `references/pair3-v8-handle-discovery.md`, and `references/pair3-collision-detection.md`.
+**Related:** Pair 3 terminal-cloning lessons → `references/pair3-v10-explicit-cloning.md`, `references/pair3-v8-handle-discovery.md`, `references/pair3-v17-geometry-clone.md`, `references/pair3-collision-detection.md`, and `references/pair3-v19-v24-iteration-log.md` (mistake-to-acceptance timeline).
 
 ## When to Use This Skill
 
